@@ -10,6 +10,8 @@
 
 Hi, I'm **Asparyame**, currently focusing on **LLM inference systems**, **RL post-training infrastructure (RL Infra)**, and **Agent engineering**. I enjoy analyzing complex systems through source walkthroughs, mathematical derivations, and hands-on profiling.
 
+**Blog / 博客**：[asparyame.github.io](https://asparyame.github.io)
+
 ---
 
 ### Focus / 关注方向
@@ -34,13 +36,3 @@ Hi, I'm **Asparyame**, currently focusing on **LLM inference systems**, **RL pos
 - `2026-12-04` · [从 SFT 到 GRPO / DAPO：面向 RL Infra 的无 Critic 算法速通教程](https://asparyame.github.io/posts/rl-infra/grpo_dapo_for_rl_infra/)
 
 <!-- BLOG-POST-LIST:END -->
-
----
-
-<p align="center">
-  <a href="https://asparyame.github.io">Blog 博客</a> ·
-  <a href="https://asparyame.github.io/archive/">Timeline 时间线</a> ·
-  <a href="https://asparyame.github.io/blog/">Topics 专题</a> ·
-  <a href="https://asparyame.github.io/about/">About 关于</a> ·
-  <a href="https://asparyame.github.io/rss.xml">RSS</a>
-</p>
