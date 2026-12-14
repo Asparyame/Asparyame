@@ -6,7 +6,7 @@
 
 <br />
 
-你好，我是 **阿斯巴盐 (Asparyame)**，当前主要关注大模型推理系统、强化学习后训练基础设施（RL Infra）与 Agent 工程，喜欢通过源码拆解、公式推导和实测 Profiling 进行复杂的系统分析。
+你好，我是 **阿斯巴盐**，当前主要关注大模型推理系统、强化学习后训练基础设施（RL Infra）与 Agent 工程，喜欢通过源码拆解、公式推导和实测 Profiling 进行复杂的系统分析。
 
 Hi, I'm **Asparyame**, currently focusing on **LLM inference systems**, **RL post-training infrastructure (RL Infra)**, and **Agent engineering**. I enjoy analyzing complex systems through source walkthroughs, mathematical derivations, and hands-on profiling.
 
