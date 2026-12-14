@@ -16,12 +16,10 @@ Hi, I'm **Asparyame**, currently focusing on **LLM inference systems**, **RL pos
 
 ### Focus / 关注方向
 
-| Area / 方向                                                                        | Notes & Topics / 专栏内容                                                                                                                                                                  |
-| :--------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[RL Infra](https://asparyame.github.io/blog/rl-infra/)**                    | GRPO/DAPO algorithm–system constraints, veRL + Ray data-plane internals, Megatron-LM 5D parallelism. <br /> 强化学习后训练基建：算法系统约束、Ray/veRL 传输排障与 Megatron 并行通信推导。 |
-| **[LLM Inference](https://asparyame.github.io/blog/inference/)**              | Mini-SGLang source walkthroughs: forward operators, TP, Chunked Prefill, and paged Radix KV Cache. <br /> 推理系统源码拆解：前向算子、请求调度、分块 Prefill 与前缀缓存复用。              |
-| **[Agent Systems](https://asparyame.github.io/blog/agents/)**                 | Agent evolution, Skills design, multi-agent repository workflows, and long-context strategies. <br /> Agent 架构与反思：演进路线、Skills 边界、仓库多 Agent 分工与长上下文工程。           |
-| **[Engineering &amp; Papers](https://asparyame.github.io/blog/engineering/)** | App Infra (platform, client runtime, build pipeline), SDK craft, and ML formula derivations. <br /> 工程基建与论文推导：中台、客户端、编译构建生产线与核心算法推导。                       |
+- **[RL Infra](https://asparyame.github.io/blog/rl-infra/)** · 强化学习后训练基建
+- **[LLM Inference](https://asparyame.github.io/blog/inference/)** · 推理系统
+- **[Agent Systems](https://asparyame.github.io/blog/agents/)** · Agent 设计
+- **[Engineering & Algorithms](https://asparyame.github.io/blog/engineering/)** · 工程基建与算法推导
 
 ---
 
