@@ -26,11 +26,9 @@ Hi, I'm **Asparyame**, currently focusing on **LLM inference systems**, **RL pos
 ### Recent Writing / 最新发布
 
 <!-- BLOG-POST-LIST:START -->
-
 - `2026-12-13` · [Megatron-LM 5D 并行（TP / SP / PP / CP / EP）切分方式与通信量公式全解](https://asparyame.github.io/posts/rl-infra/megatron_5d_parallelism_comm_guide/)
 - `2026-12-12` · [单个 Transformer 层的前向、反向计算与 Megatron 并行通信全解](https://asparyame.github.io/posts/rl-infra/transformer_forward_backward_megatron_guide/)
 - `2026-12-11` · [从“750 MB/s 传输墙”到 5.6× 提速：一次 DataProto 性能排查的三次反转](https://asparyame.github.io/posts/rl-infra/stage0a_analysis/)
 - `2026-12-10` · [veRL Single Controller + Ray 底层数据传输全链路解析](https://asparyame.github.io/posts/rl-infra/ray_dataproto_internals/)
 - `2026-12-04` · [从 SFT 到 GRPO / DAPO：面向 RL Infra 的无 Critic 算法速通教程](https://asparyame.github.io/posts/rl-infra/grpo_dapo_for_rl_infra/)
-
 <!-- BLOG-POST-LIST:END -->
